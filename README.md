@@ -6,7 +6,16 @@
 - Python MapReduce demo
 
 <a href="https://www.youtube.com/watch?v=aReuLtY0YMI"><img src="images/maxresdefault.jpg" alt="Watch the video" width="50%"></a>
+
 ![alt text](image.png)
+
+## Download zip
+```
+wget -O hadoop.zip "https://github.com/asimriaz/Advance-DBMS-Fall-2026/blob/Lecture-11/hadoop.zip?raw=1"
+
+unzip hadoop.zip
+```
+
 This folder starts a small **Apache Hadoop 3.4.1** cluster on your own computer using Docker,
 then runs a **word count written in Python** on it with **Hadoop Streaming**.
 
