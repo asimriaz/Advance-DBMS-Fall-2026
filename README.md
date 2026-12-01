@@ -6,7 +6,7 @@
 - Python MapReduce demo
 
 <a href="https://www.youtube.com/watch?v=aReuLtY0YMI"><img src="images/maxresdefault.jpg" alt="Watch the video" width="50%"></a>
-
+![alt text](image.png)
 This folder starts a small **Apache Hadoop 3.4.1** cluster on your own computer using Docker,
 then runs a **word count written in Python** on it with **Hadoop Streaming**.
 
@@ -81,6 +81,8 @@ Hadoop Streaming runs any program that reads **standard input** and writes **sta
 A key/value pair is one line: `key<TAB>value`.
 
 <img src="images/flowchart.png" width="50%">
+
+<img src="images/image.png" width="50%">
 
 You can test the same logic on your own computer, without Hadoop, with a Unix pipe.
 `sort` plays the part of Hadoop's shuffle & sort:
