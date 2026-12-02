@@ -7,7 +7,6 @@
 
 <a href="https://www.youtube.com/watch?v=aReuLtY0YMI"><img src="images/maxresdefault.jpg" alt="Watch the video" width="50%"></a>
 
-![alt text](image.png)
 
 ## Download zip
 ```
