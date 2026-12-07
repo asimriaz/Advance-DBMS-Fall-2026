@@ -1,5 +1,8 @@
 # Apache Spark Lab (Docker Compose)
 
+<a href="https://www.youtube.com/watch?v=QaoJNXW6SQo"><img src="images/spark.jpg" alt="Watch the video" width="50%"></a>
+
+
 One Spark 3.5.3 standalone cluster with a working example for each Spark module:
 
 | Module (Hadoop counterpart) | Spark component | Example |
@@ -11,6 +14,13 @@ One Spark 3.5.3 standalone cluster with a working example for each Spark module:
 | Real-time Streaming (Storm) | Structured Streaming | `apps/05_streaming.py` |
 
 ## Start
+```bash
+cd~
+mkdir apache_spark
+wget -O spark-lab.zip "https://github.com/asimriaz/Advance-DBMS-Fall-2026/blob/Lecture-12/spark-lab.zip?raw=1"
+unzip spark-lab.zip
+```
+
 ```bash
 docker compose up -d --build        # first build pulls apache/spark and installs numpy
 docker compose ps
