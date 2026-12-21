@@ -21,29 +21,10 @@ By completing these labs, you will:
 Debian 13 ("trixie") ships Python 3.13 as `python3`. The latest stable release is **Python 3.15.3** (released 8 Dec 2026). Do not replace the system `python3`, because Debian's own tools depend on it. Build 3.15 alongside it with `make altinstall`.
 
 ```bash
-# 1. Build tools and libraries Python needs
 sudo apt update
-sudo apt install -y build-essential wget libssl-dev zlib1g-dev libbz2-dev \
-  libreadline-dev libsqlite3-dev libffi-dev liblzma-dev libncursesw5-dev \
-  tk-dev uuid-dev libgdbm-dev libzstd-dev
-
-# 2. Download and unpack the source
-cd /tmp
-wget https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tar.xz
-tar -xf Python-3.15.3.tar.xz
-cd Python-3.15.3
-
-# 3. Configure, build and install (altinstall keeps the system python3 untouched)
-./configure --enable-optimizations --with-ensurepip=install
-make -j"$(nproc)"
-sudo make altinstall
-
-# 4. Check
-python3.15 --version      # Python 3.15.3
-python3.15 -m pip --version
+sudo apt install python3 python3-venv python3-pip -y
+python3 --version
 ```
-
-If the lab machines have no internet, copy `Python-3.15.3.tar.xz` to them first (USB stick or the local server) and skip the `wget` line.
 
 ## Configure pip for the local (offline) package server
 
