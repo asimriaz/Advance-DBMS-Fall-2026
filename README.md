@@ -56,7 +56,7 @@ EOF2
 
 ```bash
 cd ~
-download link
+wget -O vector-db.zip "https://github.com/asimriaz/Advance-DBMS-Fall-2026/blob/Lecture-14/vector-db.zip?raw=1"
 unzip vector-db.zip && cd vector-db
 
 # 1. Run the setup script
