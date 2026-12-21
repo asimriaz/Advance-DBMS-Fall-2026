@@ -1,5 +1,8 @@
 # 🔍 Vector Databases 
 
+<a href="https://www.youtube.com/watch?v=-n4DglZ7Afc"><img src="images/vector.jpg" alt="Watch the video" width="50%"></a>
+<a href="https://www.youtube.com/watch?v=VVNYQKDLY5s"><img src="images/lab.jpg" alt="Watch the video" width="50%"></a>
+
 ## 📚 Overview
 
 Welcome to the Vector Databases hands-on labs! These labs teach you how vector databases work through **simple, practical examples** following Tia, an HR manager who transforms her employee handbook search from frustrating keyword matching to intelligent semantic search.
