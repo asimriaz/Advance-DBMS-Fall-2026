@@ -1,4 +1,4 @@
-# 🔍 Vector Databases - Super Simple Labs
+# 🔍 Vector Databases 
 
 ## 📚 Overview
 
